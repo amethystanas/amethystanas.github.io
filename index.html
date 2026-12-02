@@ -4,6 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Anas Benbaki</title>
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
 <meta name="description" content="Anas Benbaki, final-year AI engineering student (Master's level) at ENSEIRB-MATMECA, Bordeaux. Reinforcement learning, evaluation of learning systems, machine learning for science.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -57,6 +58,38 @@
     .portrait img { width: 220px; }
   }
   .portrait figcaption { font-family: var(--mono); font-size: 11px; color: var(--muted); margin-top: 10px; }
+  .sec-interests  { --acc: #4b55c8; --acc-soft: #e6e8fb; }
+  .sec-experience { --acc: #1c7a70; --acc-soft: #dcefeb; }
+  .sec-projects   { --acc: #b4532a; --acc-soft: #f6e5dc; }
+  .sec-education  { --acc: #7b3f93; --acc-soft: #efe3f3; }
+  .sec h2 { color: var(--acc); border-bottom: 2px solid var(--acc); }
+  .sec h2::before { content: ""; display: inline-block; width: 10px; height: 10px; border-radius: 50%; background: var(--acc); margin-right: 12px; vertical-align: 3px; }
+  .sec .item { border-left: 3px solid var(--acc-soft); padding-left: 16px; }
+  .sec .item:hover { border-left-color: var(--acc); }
+  .sec a { color: var(--acc); }
+  .sec .tag { border-color: var(--acc); color: var(--acc); background: var(--acc-soft); }
+  .sec .item h3 { margin-top: 0; padding-top: 2px; }
+  .sec .item { margin-bottom: 26px; transition: border-color .2s; }
+  nav .links a[href="#interests"]:hover { color: #4b55c8; }
+  nav .links a[href="#experience"]:hover { color: #1c7a70; }
+  nav .links a[href="#projects"]:hover { color: #b4532a; }
+  .sec-interests  { --band: #e9ebfb; }
+  .sec-experience { --band: #e1f1ed; }
+  .sec-projects   { --band: #f8eae2; }
+  .sec-education  { --band: #f1e7f5; }
+  .sec { background: var(--band); border-radius: 12px; padding: 36px 36px 14px; margin-top: 28px; }
+  @media (max-width: 680px) { .sec { padding: 28px 20px 8px; } }
+  .sec-interests { margin-top: 64px; }
+  .sec h2 { margin-top: 0; }
+  .sec .item { border-left-color: color-mix(in srgb, var(--acc) 28%, transparent); }
+  .sec .tag { background: transparent; }
+  main { padding-bottom: 40px; }
+  .looking { border-radius: 0 12px 12px 0; padding: 20px 24px; }
+  .sec { background: transparent; transition: background-color .25s ease; }
+  .sec:hover { background: var(--band); }
+  .sec .item { border-radius: 0 8px 8px 0; padding-top: 6px; padding-bottom: 6px; transition: border-color .2s, background-color .2s; }
+  .sec .item:hover { background: color-mix(in srgb, var(--acc) 7%, transparent); }
+  @media (hover: none) { .sec { background: var(--band); } }
 </style>
 </head>
 <body>
@@ -99,17 +132,27 @@
     <p>Longer term, I'm interested in a PhD (or an MSc first), and I'd be glad if this internship could be a first step towards it.</p>
   </div>
 
+  <section class="sec sec-interests">
   <h2 id="interests">Interests</h2>
 
-  <h3>Reinforcement learning and decision-making</h3>
-  <p>Reward design, and agents that do well on the reward we wrote but not on what we meant.</p>
+  <div class="item">
+    <h3>Reinforcement learning and decision-making</h3>
+    <p>Reward design, and agents that do well on the reward we wrote but not on what we meant.</p>
+  </div>
 
-  <h3>Evaluation of learning systems</h3>
-  <p>Telling what a model has actually learned. Grading model-written proofs taught me that the hardest errors are fluent, confident answers with one subtle flaw.</p>
+  <div class="item">
+    <h3>Evaluation of learning systems</h3>
+    <p>Telling what a model has actually learned. Grading model-written proofs taught me that the hardest errors are fluent, confident answers with one subtle flaw.</p>
+  </div>
 
-  <h3>Machine learning for science</h3>
-  <p>Learning physical quantities from structured data, and finding out how much of the answer the inputs can actually predict.</p>
+  <div class="item">
+    <h3>Machine learning for science</h3>
+    <p>Learning physical quantities from structured data, and finding out how much of the answer the inputs can actually predict.</p>
+  </div>
 
+  </section>
+
+  <section class="sec sec-experience">
   <h2 id="experience">Experience</h2>
 
   <div class="item">
@@ -130,6 +173,9 @@
     <p>Built and deployed a hotline platform with telephone (IVR) integration that helps people with disabilities access employment support.</p>
   </div>
 
+  </section>
+
+  <section class="sec sec-projects">
   <h2 id="projects">Projects</h2>
 
   <div class="item">
@@ -159,6 +205,9 @@
     <p class="links"><a href="https://amethystbot.streamlit.app/">Demo</a><a href="https://github.com/amethystanas/langchain-rag-chatbot">Code</a></p>
   </div>
 
+  </section>
+
+  <section class="sec sec-education">
   <h2 id="education">Education</h2>
 
   <div class="item">
@@ -174,6 +223,7 @@
   </div>
 
   <p class="meta" style="margin-top:22px">Languages: English (IELTS 8.0), French, Arabic (native).</p>
+  </section>
 </main>
 
 <footer>
